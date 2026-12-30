@@ -240,7 +240,7 @@ export const projeler = [
     resimler: [['Alarm çalıyor', 'Ringing'], ['Kalktın', 'You’re up'], ['Alarmlar', 'Alarms'], ['Çalar mı?', 'Will it ring?']],
   },
   {
-    slug: 'paket-basi', grup: 'mobil', ad: 'Paket Başı', renk: '#b83a18', yazi: 'ak', durum: durdu,
+    slug: 'paket-basi', grup: 'mobil', ad: 'Paket Başı', renk: '#b83a18', yazi: 'ak', durum: durdu, kod: 'paket-basi',
     dene: 'https://paket-basi.expo.app',
     kisa: ['Motokuryeye cebine kalan parayı gösterir.', 'Shows couriers what is left after costs.'],
     ne: [
