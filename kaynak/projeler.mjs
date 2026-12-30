@@ -81,7 +81,7 @@ export const projeler = [
     resimler: [['Açılış', 'First screen'], ['İstanbul haritası', 'The map of İstanbul'], ['Garaj', 'The garage'], ['İlk ders', 'The first lesson']],
   },
   {
-    slug: 'ev-baristasi', grup: 'mobil', ad: 'Ev Baristası', renk: '#e9c9a8', yazi: 'kara', durum: hazirlik,
+    slug: 'ev-baristasi', grup: 'mobil', ad: ['Ev Baristası', 'Home Barista'], renk: '#e9c9a8', yazi: 'kara', durum: hazirlik,
     dene: 'https://ev-baristasi--deneme.expo.app',
     kisa: ['Evde iyi kahve yapmayı kısa derslerle öğretir.', 'Teaches you to make good coffee at home, in short lessons.'],
     ne: [
