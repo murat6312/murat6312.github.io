@@ -4,16 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Renk Analizi Deneyi · Murat Tekin</title>
-<meta name="description" content="Beyaz kâğıt, fotoğraftaki rengi düzeltir mi?">
+<meta name="description" content="Fotoğrafa konan beyaz kâğıt ışık farkını siler mi, onu ölçer.">
 <meta property="og:title" content="Renk Analizi Deneyi · Murat Tekin">
-<meta property="og:description" content="Beyaz kâğıt, fotoğraftaki rengi düzeltir mi?">
+<meta property="og:description" content="Fotoğrafa konan beyaz kâğıt ışık farkını siler mi, onu ölçer.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://murat6312.github.io/renk/">
-<meta property="og:image" content="https://murat6312.github.io/medya/renk-kapak.webp">
+<meta property="og:image" content="https://murat6312.github.io/medya/paylas-renk.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../medya/simge.svg" type="image/svg+xml">
 <link rel="preload" href="../medya/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../stil.css">
-<script>try{var d=localStorage.dil||((navigator.language||'tr').slice(0,2)==='tr'?'tr':'en');document.documentElement.lang=document.documentElement.dataset.dil=d}catch(e){}</script>
+<script>try{var d=localStorage.dil||((navigator.language||'tr').slice(0,2)==='tr'?'tr':'en');document.documentElement.lang=document.documentElement.dataset.dil=d;var b=["Renk Analizi Deneyi · Murat Tekin","Colour Analysis Experiment · Murat Tekin"];if(d==='en')document.title=b[1]}catch(e){}</script>
 </head>
 <body>
 <header class="ust">
@@ -27,12 +30,12 @@
 <main class="ayrinti">
 <section class="kahraman kara genis" style="--renk:#efd9e3">
   <div class="soz">
-    <h1>Renk Analizi Deneyi</h1>
-    <p class="kisa"><span lang="tr">Beyaz kâğıt, fotoğraftaki rengi düzeltir mi?</span><span lang="en">Can a sheet of paper fix the colours in a photo?</span></p>
-    <ul><li><span lang="tr">Ten, saç ve göz rengini ayrı ayrı ölçer</span><span lang="en">Measures skin, hair and eye colour separately</span></li><li><span lang="tr">Düzeltmeden önceki ve sonraki farkı yan yana koyar</span><span lang="en">Puts the spread before and after correction side by side</span></li><li><span lang="tr">Uygulama yapmadan önce soruyu ucuza sınar</span><span lang="en">Tests the question cheaply before building an app</span></li></ul>
+    <h1><span lang="tr">Renk Analizi Deneyi</span><span lang="en">Colour Analysis Experiment</span></h1>
+    <p class="kisa"><span lang="tr">Fotoğrafa konan beyaz kâğıt ışık farkını siler mi, onu ölçer.</span><span lang="en">Tests whether a white sheet of paper can cancel out the lighting in a photo.</span></p>
+    <ul><li><span lang="tr">Ten, saç ve göz rengini ayrı ayrı ölçer</span><span lang="en">Measures skin, hair and eye colour separately</span></li><li><span lang="tr">Düzeltmeden önceki ve sonraki farkı yan yana koyar</span><span lang="en">Puts the spread before and after correction side by side</span></li><li><span lang="tr">Kareler bilgisayardan çıkmaz</span><span lang="en">Photos never leave the computer</span></li></ul>
     
   </div>
-  <div class="pencere"><img src="../medya/renk-kapak.webp" width="1084" height="629" alt="Sonuç sayfası" ></div>
+  <div class="pencere"><img src="../medya/renk-kapak.webp" width="960" height="600" alt="" ></div>
 </section>
 <section class="metin">
   <div>
@@ -41,23 +44,23 @@
   </div>
   <div>
     <h2><span lang="tr">Nasıl yapıldı?</span><span lang="en">How was it made?</span></h2>
-    <p><span lang="tr">Şimdilik yapay örneklerle doğrulandı, gerçek fotoğraflarla ölçüm yapılmadı.</span><span lang="en">Verified on synthetic samples so far, not yet measured on real photos.</span></p>
+    <p><span lang="tr">Araç yapay örneklerle doğrulandı. Gerçek fotoğraflarla ölçüm henüz yapılmadı.</span><span lang="en">The tool has been verified on synthetic samples. It has not been run on real photos yet.</span></p>
   </div>
 </section>
 <section class="ekranlar">
   <h2><span lang="tr">Ekranlar</span><span lang="en">Screens</span></h2>
   <div class="serit" tabindex="0" role="group" aria-label="Renk Analizi Deneyi">
-    <figure class="dik"><img src="../medya/renk-1.webp" width="540" height="870" alt="Sonuç sayfası" loading="lazy"><figcaption><span lang="tr">Sonuç sayfası</span><span lang="en">Results page</span></figcaption></figure>
+    <figure class="dik"><a href="../medya/renk-1.webp"><img src="../medya/renk-1.webp" width="540" height="870" alt="" loading="lazy"><span class="alt"><span lang="tr">Sonuç sayfası</span><span lang="en">Results page</span></span></a></figure>
   </div>
-  
+  <p class="not"><span lang="tr">Ekrandaki 72 kare yapay örnektir, gerçek fotoğraf sonucu değildir.</span><span lang="en">The 72 frames shown are synthetic samples, not results from real photos.</span></p>
 </section>
 <dl class="kunye">
   <div><dt><span lang="tr">Durum</span><span lang="en">Status</span></dt><dd><span lang="tr">Deney</span><span lang="en">Experiment</span></dd></div>
   <div><dt><span lang="tr">Nerede çalışır</span><span lang="en">Runs on</span></dt><dd><span lang="tr">Tarayıcı</span><span lang="en">Browser</span></dd></div>
   <div><dt><span lang="tr">Teknoloji</span><span lang="en">Built with</span></dt><dd>JavaScript, MediaPipe</dd></div>
-  <div><dt><span lang="tr">Kod</span><span lang="en">Code</span></dt><dd><span lang="tr">Gizli</span><span lang="en">Private</span></dd></div>
 </dl>
 <nav class="gecis"><a href="../"><span lang="tr">Bütün projeler</span><span lang="en">All projects</span></a><a href="../knockwind/"><span lang="tr">Sıradaki:</span><span lang="en">Next:</span> Knockwind</a></nav>
+<dialog id="buyuk"><img alt=""><p></p></dialog>
 </main>
 <script src="../betik.js"></script>
 </body>

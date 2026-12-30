@@ -1,5 +1,6 @@
-// Vitrindeki bütün projeler. Her metin [Türkçe, İngilizce].
+// Vitrindeki bütün projeler. Her metin [Türkçe, İngilizce]; ad iki dilde aynıysa tek yazılır.
 // Yeni proje: buraya bir kayıt ekle, görsellerini medya/<slug>-1.webp … diye koy, `node kaynak/kur.mjs` çalıştır.
+// İsteğe bağlı görseller: <slug>-kapak.webp projenin yüzü, <slug>-kart.webp yalnız ana sayfadaki kart.
 
 export const kisi = {
   ad: 'Murat Tekin',
@@ -15,32 +16,33 @@ export const gruplar = [
 ];
 
 const hazirlik = ['Mağazaya hazırlanıyor', 'Getting ready for the stores'];
-const durdu = ['Durduruldu', 'Stopped'];
+const durdu = ['Durduruldu', 'Discontinued'];
 const calisiyor = ['Çalışıyor', 'Working'];
+const deneme = ['Çalışan deneme sürümü', 'Working demo'];
 
 export const projeler = [
   {
     slug: 'knockwind', grup: 'oyun', ad: 'Knockwind', renk: '#1a6fb0', yazi: 'ak', video: 'dik', durum: hazirlik,
-    kisa: ['Rüzgârgülünü çevir, blokları adalardan uçur.', 'Spin the pinwheel, blow the blocks off the islands.'],
+    kisa: ['Rüzgârgülünü çevirip blokları adalardan uçurduğun bulmaca oyunu.', 'A puzzle game where you spin pinwheels to blow blocks off islands.'],
     ne: [
       'Sakin bir bulmaca oyunu. Parmağınla bir rüzgârgülünü çekip bırakıyorsun, çıkan rüzgâr üst üste duran blokları adadan aşağı itiyor. Çevirme hakkın sınırlı, o yüzden hangisini, ne yöne ve kaç kez çevireceğini düşünüyorsun.',
       'A calm puzzle game. You pull a pinwheel with your finger and let go, and its wind pushes the stacked blocks off the island. Spins are limited, so the puzzle is which one to turn, which way and how many times.',
     ],
     maddeler: [
       ['10 dünya, 300 bölüm ve her gün yeni bir bölüm', '10 worlds, 300 levels and a new level every day'],
-      ['Teker teker gelen 33 kural: buz, fener, tramboline düşen blok, roket', '33 rules that arrive one by one: ice, lanterns, trampolines, rockets'],
-      ['Her kuralı oyunun kendi fiziğiyle oynayan kısa bir film anlatır', 'Each rule is explained by a short film played with the game’s own physics'],
+      ['Yavaş yavaş açılan 33 yeni öğe: buz, fener, trambolin, roket', '33 new elements that arrive one by one: ice, lanterns, trampolines, rockets'],
+      ['Her yeni öğeyi oyunun içinden kısa bir canlandırma tanıtır', 'Each new element is introduced by a short clip from the game itself'],
     ],
     nasil: [
       'Fizik motoru telefonda ve bilgisayarda birebir aynı sonucu verecek şekilde yazıldı. Bu sayede her bölümün çözülebildiğini bilgisayar önceden denetliyor.',
       'The physics gives exactly the same result on a phone and on a computer, so a solver can check ahead of time that every level can be won.',
     ],
     teknik: 'React Native, Expo, TypeScript, Skia', platform: ['Android, iOS', 'Android, iOS'],
-    resimler: [['Oyundan ekranlar', 'Screens from the game'], ['On dünya', 'The ten worlds'], ['Etkinlikler ve ödüller', 'Events and rewards'], ['Sonraki dünyalardan bölümler', 'Levels from the later worlds']],
+    resimler: [['Ana ekran', 'Home'], ['Gök Adaları', 'Sky Islands'], ['92. bölüm', 'Level 92'], ['277. bölüm', 'Level 277'], ['Şans çarkı', 'Lucky wheel'], ['On dünya', 'The ten worlds']],
   },
   {
     slug: 'elastic-connect', grup: 'oyun', ad: 'Elastic Connect', renk: '#0e4f5c', yazi: 'ak', video: 'dik', durum: hazirlik,
-    kisa: ['Lastikleri çivilere ger, boşta çivi bırakma.', 'Stretch rubber bands over the pins until none is left bare.'],
+    kisa: ['Lastikleri çivilere gererek oynanan bulmaca oyunu.', 'A puzzle game played by stretching rubber bands over pins.'],
     ne: [
       'Lastik ve çivilerle oynanan bir bulmaca. Sepetten bir lastik seçip iki çivi arasına geriyorsun. Rengi, ne kadar uzayabildiğini söylüyor. Bütün çiviler lastikle kaplanınca bölüm bitiyor.',
       'A puzzle made of rubber bands and pins. You pick a band from its basket and stretch it between two pins. Its colour tells how far it reaches. The level is solved when every pin is covered.',
@@ -51,7 +53,7 @@ export const projeler = [
       ['Lastik, ne kadar sert bıraktığına göre başka başka titriyor', 'A band trembles differently depending on how hard you let go'],
     ],
     nasil: [
-      'Bulmacanın kuralları ekrandan ayrı, saf bir hesap olarak yazıldı ve baştan sona test ediliyor. Tahta ekran kartında çiziliyor, bu yüzden lastik parmağı takılmadan izliyor.',
+      'Oyunun kuralları ekran kodundan ayrı yazıldı ve baştan sona test ediliyor. Tahta ekran kartında çiziliyor, bu yüzden lastik parmağı takılmadan izliyor.',
       'The rules are pure logic, kept apart from the screen and fully tested. The board is drawn on the graphics chip, so a band follows the finger without a hitch.',
     ],
     teknik: 'React Native, Expo, TypeScript, Skia, Reanimated', platform: ['Android, iOS', 'Android, iOS'],
@@ -60,10 +62,10 @@ export const projeler = [
   {
     slug: 'paket-bende', grup: 'oyun', ad: 'Paket Bende', renk: '#f26b21', yazi: 'kara', video: 'dik', durum: hazirlik,
     dene: 'https://paket-bende.expo.app',
-    kisa: ['Tek motorla başla, üç şehrin kurye patronu ol.', 'Start with one moped and run the couriers of three cities.'],
+    kisa: ['Tek motorla başlayıp üç şehre yayılan kurye şirketi oyunu.', 'A game about growing one moped into a courier company in three cities.'],
     ne: [
-      'Kurye şirketi yönettiğin bir oyun. Eski bir motor ve 5.000 lirayla başlıyorsun. İstanbul, Ankara ve İzmir’in gerçek sokak haritasında paketleri zincirleyip teslim ediyor, motor alıyor ve ilçe ilçe şube açıyorsun.',
-      'A game about running a courier company. You begin with a worn-out moped and 5,000 lira, chain deliveries on the real street maps of İstanbul, Ankara and İzmir, buy motorcycles and open branches district by district.',
+      'Kurye şirketi yönettiğin bir oyun. Eski bir motor ve 5.000 lirayla başlıyorsun. İstanbul, Ankara ve İzmir’in gerçek sokak haritasında paketleri art arda teslim ediyor, motor alıyor ve ilçe ilçe şube açıyorsun.',
+      'A game about running a courier company. You begin with a worn-out moped and 5,000 lira, make deliveries on the real street maps of İstanbul, Ankara and İzmir, buy motorcycles and open branches district by district.',
     ],
     maddeler: [
       ['Üç şehirde 94 ilçe, gerçek yollar', '94 districts in three cities, on real roads'],
@@ -92,15 +94,15 @@ export const projeler = [
       ['11 dilde, hesap açmadan ve internetsiz', '11 languages, no account, works offline'],
     ],
     nasil: [
-      'Bütün içerik telefonda duruyor, sunucu yok. Metinler mağaza güncellemesi beklemeden yenilenebiliyor.',
-      'All content lives on the phone and there is no server. Texts can be renewed without waiting for a store update.',
+      'Dersler telefonda duruyor, bu yüzden internetsiz açılıyor. Düzeltilen bir metin mağaza güncellemesi beklemeden telefona ulaşıyor.',
+      'Lessons are stored on the phone, so they open offline. A corrected text reaches the phone without waiting for a store update.',
     ],
     teknik: 'React Native, Expo, TypeScript, Zustand', platform: ['Android, iOS, tarayıcı', 'Android, iOS, browser'],
     resimler: [['Bugün', 'Today'], ['Ders kartı', 'A lesson card'], ['Mini test', 'The quiz'], ['Sorun giderici', 'Fix my coffee']],
   },
   {
     slug: 'toonfold', grup: 'mobil', ad: 'Toonfold', renk: '#ffd25a', yazi: 'kara', durum: hazirlik,
-    kisa: ['Uzun webtoon şeritlerini sayfa sayfa okutur.', 'Reads long webtoon strips page by page.'],
+    kisa: ['Webtoon denen uzun çizgi romanları ekrana uyan sayfalara böler.', 'Splits long webtoon strips into pages that fit your screen.'],
     ne: [
       'Webtoon bölümleri tek parça, metrelerce uzun resimlerdir. Toonfold elindeki bölümü telefonun ekranına uyan sayfalara böler. Kesimi hep boşluktan yapar, konuşma balonunu ortadan bölmez.',
       'Webtoon chapters are single images, metres long. Toonfold splits a chapter you already have into pages that fit the screen. It always cuts in the blank space and never through a speech bubble.',
@@ -111,7 +113,7 @@ export const projeler = [
       ['Dosyalar telefondan çıkmaz', 'Files never leave the phone'],
     ],
     nasil: [
-      'Şeridi satır satır tarayan yerel bir modül boşlukları buluyor, bölme kararını ayrıca test edilen bir hesap veriyor. Android tarafı Kotlin, iOS tarafı Swift.',
+      'Şeridi satır satır tarayan yerel bir modül boşlukları buluyor, nereden bölüneceğine ayrı test edilen bir kod karar veriyor. Android tarafı Kotlin, iOS tarafı Swift.',
       'A native module scans the strip row by row to find the gaps, and separately tested logic decides where to cut. Kotlin on Android, Swift on iOS.',
     ],
     not: [
@@ -119,7 +121,7 @@ export const projeler = [
       'Comic shown: Pepper&Carrot, episode 6, by David Revoy (peppercarrot.com), CC BY 4.0.',
     ],
     teknik: 'React Native, Expo, Kotlin, Swift', platform: ['Android, iOS', 'Android, iOS'], kapak: 2,
-    resimler: [['Kitaplık', 'Library'], ['Bir sayfa', 'A page'], ['Ekrana sığdırılmış kareler', 'Panels packed to the screen'], ['Dışa aktarma', 'Export']],
+    resimler: [['Kitaplık', 'Library'], ['Bir sayfa', 'A page'], ['Dışa aktarma', 'Export']],
   },
   {
     slug: 'golden-frame', grup: 'mobil', ad: 'Golden Frame', renk: '#3b2fa8', yazi: 'ak', durum: hazirlik,
@@ -134,19 +136,19 @@ export const projeler = [
       ['Videolar telefondan çıkmaz', 'Videos never leave the phone'],
     ],
     nasil: [
-      'Önce videonun tamamına seyrek bakılıyor, sonra yalnız umut veren anların çevresi kare kare inceleniyor. Böylece uzun videolarda da pil ve zaman harcanmıyor.',
+      'Önce videonun tamamına seyrek bakılıyor, sonra yalnız umut veren anların çevresi kare kare inceleniyor. Böylece uzun videolarda daha az pil ve zaman harcanıyor.',
       'The whole video is sampled lightly first, then only the promising moments are examined frame by frame, which saves time and battery on long videos.',
     ],
     not: ['Örnek videolar: Mixkit.', 'Sample footage: Mixkit.'],
     teknik: 'React Native, Expo, Kotlin, Swift, ML Kit', platform: ['Android, iOS', 'Android, iOS'], kapak: 3,
-    resimler: [['İlk açılış', 'First launch'], ['Bekleyen kareler', 'Frames waiting'], ['Kaydırarak seç', 'Swipe to keep'], ['Kaydedilenler', 'Saved']],
+    resimler: [['İlk açılış', 'First launch'], ['Kareler hazır olunca gelen bildirim', 'Notification when frames are ready'], ['Kaydırarak seç', 'Swipe to keep'], ['Kaydedilenler', 'Saved']],
   },
   {
-    slug: 'yz-haberi', grup: 'mobil', ad: 'Günün Yapay Zeka Haberi', renk: '#c9cef2', yazi: 'kara', durum: hazirlik,
-    kisa: ['Yapay zekâda günün tek önemli haberi, Türkçe.', 'The one AI story that matters today, in Turkish.'],
+    slug: 'yz-haberi', grup: 'mobil', ad: ['Günün Yapay Zeka Haberi', 'AI Story of the Day'], renk: '#c9cef2', yazi: 'kara', durum: hazirlik,
+    kisa: ['Yapay zekâda günün en önemli haberini Türkçe özetler.', 'Sums up the most important AI story of the day, in Turkish.'],
     ne: [
-      'Yapay zekâyı bütün gün takip etmeden bilmek isteyenler için. Sistem her sabah güvenilir kaynakları tarıyor, en önemli gelişmeyi seçiyor ve ilk kaynağından kısa bir Türkçe özet yazıyor. Bir insan onaylayınca seçtiğin saatte tek bildirim geliyor.',
-      'For people who want to know what happened in AI without following it all day. Every morning a pipeline scans trusted sources, picks the most important development and writes a short Turkish summary from the primary source. Once a person approves it, you get a single notification at the hour you chose.',
+      'Yapay zekâyı bütün gün takip etmeden bilmek isteyenler için. Sistem her sabah güvenilir kaynakları tarıyor, en önemli gelişmeyi seçiyor ve kısa bir Türkçe özet yazıyor. Bir insan onaylayınca seçtiğin saatte tek bildirim geliyor.',
+      'For people who want to know what happened in AI without following it all day. Every morning a pipeline scans trusted sources, picks the most important development and writes a short Turkish summary. Once a person approves it, you get a single notification at the hour you chose.',
     ],
     maddeler: [
       ['Günde en fazla bir bildirim', 'At most one notification a day'],
@@ -161,7 +163,7 @@ export const projeler = [
     resimler: [['Bildirim', 'The notification'], ['Bugün', 'Today'], ['Haber', 'The story'], ['Nasıl seçiyoruz', 'How we choose']],
   },
   {
-    slug: 'pilates', grup: 'mobil', ad: 'Pilates Ders Planlayıcı', renk: '#bfe3d6', yazi: 'kara', durum: hazirlik,
+    slug: 'pilates', grup: 'mobil', ad: ['Pilates Ders Planlayıcı', 'Pilates Class Planner'], renk: '#bfe3d6', yazi: 'kara', durum: hazirlik,
     kisa: ['Pilates eğitmeni dersini dakikalar içinde kurar.', 'Lets a pilates teacher build a class in minutes.'],
     ne: [
       'Mat ve reformer pilates eğitmenleri için. Eğitmen dersini defterden değil, yay ayarı ve Türkçe sözlü ipuçları hazır gelen hareket kartlarından kuruyor. Derste de aynı planı büyük yazıyla, süresiyle birlikte ekranda görüyor.',
@@ -169,7 +171,7 @@ export const projeler = [
     ],
     maddeler: [
       ['Toplam süreyi ve hedefle farkını gösterir', 'Shows the total time against the target'],
-      ['Son derslerle fazla benzeyen planı uyarır', 'Warns when a plan repeats recent classes'],
+      ['Plan son derslere fazla benziyorsa uyarır', 'Warns when a plan repeats recent classes'],
       ['Planı PDF ya da resim olarak paylaşır', 'Shares the plan as a PDF or a picture'],
     ],
     nasil: [
@@ -181,14 +183,14 @@ export const projeler = [
     resimler: [['Bugünün dersleri', 'Today’s classes'], ['Hareket kartı', 'Exercise card'], ['Denge özeti', 'Balance of the plan'], ['Ders modu', 'Class mode']],
   },
   {
-    slug: 'legendfolio', grup: 'mobil', ad: 'Legendfolio', renk: '#1c1a14', yazi: 'ak', durum: hazirlik,
-    kisa: ['Ünlü fon yöneticilerinin ne aldığını gösterir.', 'Shows what famous fund managers are buying.'],
+    slug: 'legendfolio', grup: 'mobil', ad: 'Legendfolio', renk: '#7a5c16', yazi: 'ak', durum: hazirlik,
+    kisa: ['Ünlü yatırımcıların hangi hisseleri aldığını gösterir.', 'Shows which stocks famous investors are buying.'],
     ne: [
       'ABD’de büyük fonlar hisse listelerini üç ayda bir açıklamak zorunda. Legendfolio bu resmî belgeleri okunur hâle getiriyor. Bir yatırımcının portföyünü, geçen çeyrekten bu yana ne değiştiğini ve en çok hangi hissede buluştuklarını gösteriyor.',
       'Large funds in the US must publish their holdings every quarter. Legendfolio turns those filings into something readable: an investor’s portfolio, what changed since last quarter and which stocks they agree on.',
     ],
     maddeler: [
-      ['Yatırımcı yatırımcı portföyler ve çeyreklik değişim raporu', 'Portfolios by investor and a quarterly change report'],
+      ['Her yatırımcının portföyü ve çeyreklik değişim raporu', 'Every investor’s portfolio and a quarterly change report'],
       ['Çok sayıda yatırımcının ortak aldığı hisseler', 'Stocks that many of them bought'],
       ['Bilgi verir, yatırım tavsiyesi vermez', 'Information only, not investment advice'],
     ],
@@ -201,7 +203,7 @@ export const projeler = [
   },
   {
     slug: 'damla', grup: 'mobil', ad: 'Damla', renk: '#cfe3ff', yazi: 'kara', durum: ['Geliştiriliyor', 'In development'], kod: 'A-Drop-A-day',
-    kisa: ['Günde bir damla: bilgi, fıkra ya da güzel söz.', 'A drop a day: a fact, a joke or a quote.'],
+    kisa: ['Her gün kısa bir bilgi, fıkra ya da güzel söz gönderir.', 'Sends you a short fact, joke or quote every day.'],
     ne: [
       'Seçtiğin konuda, seçtiğin saatte kısa bir bildirim gönderiyor. Yazının tamamı bildirimin içinde okunuyor, uygulamayı açman gerekmiyor. Her bilginin altında kaynağı var.',
       'Sends one short notification on the topic and at the time you chose. The whole text is readable inside the notification, so there is no need to open the app. Every fact links to its source.',
@@ -215,8 +217,8 @@ export const projeler = [
       'Bildirimler telefonda bir ay önceden kuruluyor, sunucu ve hesap yok.',
       'Notifications are scheduled on the phone a month ahead, with no server and no account.',
     ],
-    teknik: 'React Native, Expo, TypeScript', platform: ['Android, iOS', 'Android, iOS'], kapak: 2,
-    resimler: [['Konu seçimi', 'Choosing topics'], ['Günün damlası', 'Today’s drop'], ['Bildirim', 'The notification'], ['Paylaşma kartı', 'Share card']],
+    teknik: 'React Native, Expo, TypeScript', platform: ['Android, iOS', 'Android, iOS'],
+    resimler: [['Paylaşma kartı', 'Share card'], ['Bildirim', 'The notification'], ['Bilgi ve kaynağı', 'A fact and its source']],
   },
   {
     slug: 'wakecoach', grup: 'mobil', ad: 'WakeCoach', renk: '#2e1f5e', yazi: 'ak', video: 'dik', durum: durdu, kod: 'WakeCoach',
@@ -231,8 +233,8 @@ export const projeler = [
       ['Matematik, hafıza ve yazma görevleri', 'Math, memory and typing missions'],
     ],
     nasil: [
-      'Android için Kotlin ile yazıldı. Benzer uygulamalar 2026’da çoğalınca yayınlamadan durdurdum, kodu ve gerekçesi açık.',
-      'Written in Kotlin for Android. Similar apps multiplied during 2026, so I stopped before release. The code and the reasoning are open.',
+      'Android için Kotlin ile yazıldı. Benzer uygulamalar 2026’da çoğalınca yayınlamadan durdurdum. Neden durdurduğum da GitHub’da yazıyor.',
+      'Written in Kotlin for Android. Similar apps multiplied during 2026, so I stopped before release. My reasons are on GitHub too.',
     ],
     teknik: 'Kotlin, Jetpack Compose', platform: ['Android', 'Android'],
     resimler: [['Alarm çalıyor', 'Ringing'], ['Kalktın', 'You’re up'], ['Alarmlar', 'Alarms'], ['Çalar mı?', 'Will it ring?']],
@@ -259,7 +261,7 @@ export const projeler = [
     resimler: [['Bugün', 'Today'], ['Fotoğraftan kayıt', 'Entry from a photo'], ['Aylık özet', 'The month'], ['Vergi tahmini', 'Tax estimate']],
   },
   {
-    slug: 'pos-destek-ajani', grup: 'is', ad: 'POS Destek Ajanı', renk: '#10233b', yazi: 'ak', video: 'yatay', durum: calisiyor, kod: 'pos-destek-ajani',
+    slug: 'pos-destek-ajani', grup: 'is', ad: ['POS Destek Ajanı', 'Card Terminal Support Agent'], renk: '#10233b', yazi: 'ak', video: 'yatay', durum: deneme, kod: 'pos-destek-ajani',
     kisa: ['Esnafın POS sorununu çözen yapay zekâ destek ajanı.', 'An AI support agent that sorts out shops’ card terminal problems.'],
     ne: [
       'Esnaf “dünkü param neden eksik yattı?” diye yazıyor. Ajan ödeme şirketinin sistemine bakıyor, kesintileri kalem kalem açıklıyor, çözemediğini insana devrediyor. İade gibi para hareketlerinde yalnız talep açıyor, kararı bir insan veriyor.',
@@ -267,20 +269,20 @@ export const projeler = [
     ],
     maddeler: [
       ['Kart numarası yazılırsa yapay zekâya gitmeden gizlenir', 'A card number is masked before it reaches the model'],
-      ['Ana sınavda 168 denemenin 167’sini geçti', 'Passed 167 of 168 runs in the main test set'],
+      ['168 deneme konuşmasının 167’sinde istenen davranışı gösterdi', 'Behaved as required in 167 of 168 test conversations'],
       ['Konuşma başına maliyet yaklaşık 0,001 dolar', 'About $0.001 per conversation'],
     ],
     nasil: [
-      'Her değişiklikten önce yeni sınav soruları yazıldı, sonuç öncesi ve sonrasıyla ölçüldü. 488 Python testi, bir Android uygulaması ve yetkilinin onay ekranı var.',
+      'Her değişiklikten önce yeni deneme konuşmaları yazıldı, sonuç öncesi ve sonrasıyla ölçüldü. 488 Python testi, bir Android uygulaması ve yetkilinin onay ekranı var.',
       'New test cases were written before every change and results measured before and after. It comes with 488 Python tests, an Android app and an approval screen for staff.',
     ],
-    not: ['Bütün veriler sentetiktir.', 'All data is synthetic.'],
+    not: ['Ekrandaki işyerleri, kartlar ve tutarlar uydurmadır.', 'The shops, cards and amounts shown are made up.'],
     teknik: 'Python, FastAPI, Claude API, Kotlin', platform: ['Sunucu, Android', 'Server, Android'],
-    resimler: [['Hesap sorusu', 'A payout question'], ['İade onay bekliyor', 'Refund waiting for approval'], ['Yetkili onayladı', 'Approved by staff'], ['Kart numarası uyarısı', 'Card number warning']],
+    resimler: [['Arızalı cihaza çözüm', 'Help with a faulty terminal'], ['Yetkilinin onayladığı iade', 'A refund approved by staff'], ['Kart numarası uyarısı', 'Card number warning']],
   },
   {
-    slug: 'otel-misafir-ajani', grup: 'is', ad: 'Otel Misafir Ajanı', renk: '#7d4326', yazi: 'ak', durum: calisiyor,
-    kisa: ['Otel misafirine kendi dilinde yanıt verir.', 'Answers hotel guests in their own language.'],
+    slug: 'otel-misafir-ajani', grup: 'is', ad: ['Otel Misafir Ajanı', 'Hotel Guest Agent'], renk: '#7d4326', yazi: 'ak', durum: deneme,
+    kisa: ['Otel misafirlerini kendi dillerinde yanıtlayan yapay zekâ asistanı.', 'An AI assistant that answers hotel guests in their own language.'],
     ne: [
       'Misafir otoparkı, giriş saatini ya da kahvaltıyı soruyor, ajan otelin kendi bilgi dosyasından yanıtlıyor. Havlu isteği ya da arıza bildirimi gelirse personelin listesine Türkçe bir kayıt düşüyor.',
       'Guests ask about parking, check-in or breakfast and the agent answers from the hotel’s own fact file. A towel request or a fault becomes an entry in Turkish on the staff list.',
@@ -296,17 +298,17 @@ export const projeler = [
     ],
     not: ['Ekrandaki oteller kurgusaldır.', 'The hotels shown are fictional.'],
     teknik: 'Python, FastAPI, SQLite, Claude API', platform: ['Web, WhatsApp', 'Web, WhatsApp'],
-    resimler: [['Misafir sohbeti', 'Guest chat'], ['Personel listesi', 'Staff list'], ['Konuşma dökümü', 'Conversation record']],
+    resimler: [['Misafir sohbeti', 'Guest chat']],
   },
   {
-    slug: 'tez', grup: 'is', ad: 'Tez Biçim Denetimi', renk: '#1f4d3a', yazi: 'ak', durum: ['Yayına hazırlanıyor', 'Getting ready to launch'],
-    kisa: ['Tezin yazım kurallarını denetler ve düzeltir.', 'Checks a thesis against the format rules and fixes it.'],
+    slug: 'tez', grup: 'is', ad: ['Tez Biçim Denetimi', 'Thesis Format Checker'], renk: '#1f4d3a', yazi: 'ak', durum: ['Yayına hazırlanıyor', 'Getting ready to launch'],
+    kisa: ['Tezdeki kenar boşluğu, punto ve başlık hatalarını bulup düzeltir.', 'Finds and fixes margin, type size and heading errors in a thesis.'],
     ne: [
       'Öğrenci Word dosyasını yüklüyor, araç kenar boşluklarını, puntoları, başlıkları ve sayfa numaralarını enstitünün kılavuzuna göre kontrol ediyor. Bulduklarını açık bir raporda gösteriyor, düzeltilebilenleri düzeltilmiş yeni bir dosyada veriyor.',
       'A student uploads a Word file and the tool checks margins, type sizes, headings and page numbers against the university’s guide. It explains what it found and returns a new file with the fixable errors fixed.',
     ],
     maddeler: [
-      ['Kuralı hazır olmayan okulda kılavuzu okuyup kuralları çıkarır', 'If a school’s rules are not ready, it reads the guide and extracts them'],
+      ['Okulun kuralları hazır değilse kılavuzu okuyup kendisi çıkarır', 'If a school’s rules are not ready, it reads the guide and extracts them'],
       ['Özgün dosyaya dokunmaz', 'Never touches the original file'],
       ['Tez metni hiçbir dış servise gitmez', 'The thesis text is not sent to any outside service'],
     ],
@@ -318,7 +320,7 @@ export const projeler = [
     resimler: [['Rapor', 'The report'], ['Düzeltilmiş dosya', 'The corrected file'], ['Kural onayı', 'Confirming the rules'], ['Telefonda rapor', 'The report on a phone']],
   },
   {
-    slug: 'tur-fotograf', grup: 'is', ad: 'Tur Fotoğrafı', renk: '#0f5c7a', yazi: 'ak', durum: calisiyor,
+    slug: 'tur-fotograf', grup: 'is', ad: ['Tur Fotoğrafı', 'Tour Photos'], renk: '#0f5c7a', yazi: 'ak', durum: deneme,
     kisa: ['Tekne turu fotoğraflarını QR kartla misafire ulaştırır.', 'Delivers tour photos to guests with a QR card.'],
     ne: [
       'Fotoğrafçı tur başında her gruba bir kart veriyor ve önce kartı çekiyor. Tur bitince fotoğrafları topluca yüklüyor, sistem onları kartlara göre albümlere ayırıyor. Misafir kartındaki kodu okutup yalnız kendi albümünü görüyor ve satın alabiliyor.',
@@ -333,12 +335,12 @@ export const projeler = [
       'Her işletme yalnız kendi verisini görebiliyor, bunu uygulama değil veritabanının kendisi sağlıyor.',
       'Each business can only see its own data, enforced by the database itself rather than the app.',
     ],
-    not: ['Fotoğraflar bilgisayarda üretilmiş örneklerdir.', 'The photos are computer-generated samples.'],
+    not: ['Ekrandaki işletme ve rakamlar uydurmadır.', 'The business and numbers shown are made up.'],
     teknik: 'Python, FastAPI, PostgreSQL, React', platform: ['Web', 'Web'],
-    resimler: [['Misafirin albümü', 'The guest’s album'], ['Satış ekranı', 'Selling'], ['Albüm düzeltme', 'Sorting the albums'], ['QR kartlar', 'QR cards']],
+    resimler: [['Misafire verilen QR kartlar', 'QR cards for the guests'], ['Yükleme ve albümler', 'Upload and albums'], ['Aylık satışlar', 'Sales by day']],
   },
   {
-    slug: 'kavurma', grup: 'is', ad: 'Kavurma Planlayıcı', renk: '#3a241a', yazi: 'ak', durum: calisiyor,
+    slug: 'kavurma', grup: 'is', ad: ['Kavurma Planlayıcı', 'Roast Planner'], renk: '#3a241a', yazi: 'ak', durum: deneme,
     kisa: ['Kahve kavurmacısına bugün ne kavuracağını söyler.', 'Tells a coffee roastery what to roast today.'],
     ne: [
       'Siparişleri topluyor, eldeki taze kahveyi düşüyor, kavururken kaybolan ağırlığı hesaba katıyor ve makineye sığacak partilere bölüyor. Sonunda hangi kahveden kaç kilo kavrulacağı ve yeşil çekirdeğin yetip yetmediği ortaya çıkıyor.',
@@ -355,11 +357,11 @@ export const projeler = [
     ],
     not: ['Ekrandaki kavurmahane ve siparişler uydurmadır.', 'The roastery and orders shown are made up.'],
     teknik: 'Python, FastAPI, PostgreSQL, React', platform: ['Web, tablet', 'Web, tablet'],
-    resimler: [['Plan önerisi', 'Suggested plan'], ['Kavurma kaydı', 'Roast log'], ['Paketleme', 'Packing'], ['Raporlar', 'Reports']],
+    resimler: [['Plan önerisi', 'Suggested plan'], ['Paketleme', 'Packing'], ['Raporlar', 'Reports']],
   },
   {
-    slug: 'havuz-bahce', grup: 'is', ad: 'Havuz ve Bahçe Bakım', renk: '#0b625d', yazi: 'ak', durum: calisiyor,
-    kisa: ['Bakım ziyaretini fotoğraflı rapora çevirir.', 'Turns a maintenance visit into a photo report.'],
+    slug: 'havuz-bahce', grup: 'is', ad: ['Havuz ve Bahçe Bakım', 'Pool and Garden Care'], renk: '#0b625d', yazi: 'ak', durum: deneme,
+    kisa: ['Havuz ve bahçe bakımını fotoğraflı rapora çevirir.', 'Turns pool and garden maintenance into photo reports.'],
     ne: [
       'Teknisyen telefonda bugünkü listesini görüyor, havuzun ölçümlerini ya da bahçede yapılan işleri işaretleyip fotoğraf ekliyor. Ev sahibine giriş yapmadan açılan, tarihli bir rapor bağlantısı gidiyor. Yönetici de günün özetini görüyor.',
       'The technician sees today’s list on the phone, records pool readings or garden work and adds photos. The owner gets a dated report link that opens without signing in, and the manager sees the day at a glance.',
@@ -377,8 +379,8 @@ export const projeler = [
     resimler: [['Bugünkü ziyaretler', 'Today’s visits'], ['Ziyaret formu', 'Visit form'], ['Ev sahibine giden rapor', 'The owner’s report'], ['Yönetici özeti', 'Manager’s view']],
   },
   {
-    slug: 'basvuru-autofill', grup: 'arac', ad: 'Başvuru Autofill', renk: '#187040', yazi: 'ak', durum: calisiyor, kod: 'basvuru-autofill',
-    kisa: ['İş başvuru formlarını tek tuşla doldurur.', 'Fills job application forms with one key.'],
+    slug: 'basvuru-autofill', grup: 'arac', ad: ['Başvuru Autofill', 'Application Autofill'], renk: '#187040', yazi: 'ak', durum: calisiyor, kod: 'basvuru-autofill',
+    kisa: ['İş başvuru formlarını tek tıkla doldurur.', 'Fills in job application forms with one click.'],
     ne: [
       'Bilgilerini bir kez kaydediyorsun, Chrome eklentisi başvuru formlarını senin yerine dolduruyor. Emin olduğu alanı yeşil, tahmin ettiğini sarı çerçeveyle gösteriyor. Gönder düğmesine hep sen basıyorsun.',
       'You save your details once and this Chrome extension fills application forms for you. Fields it is sure of get a green frame, guesses a yellow one. You always press send yourself.',
@@ -397,28 +399,28 @@ export const projeler = [
     resimler: [['Doldurulmuş form', 'A filled form'], ['Öğretme', 'Teaching a field'], ['Ayarlar', 'Settings'], ['Eklenti penceresi', 'The popup']],
   },
   {
-    slug: 'yz-gorunurluk', grup: 'arac', ad: 'Yapay zekâ kimi öneriyor?', renk: '#e0e5ed', yazi: 'kara', durum: calisiyor,
-    kisa: ['Yapay zekânın hangi markaları önerdiğini ölçer.', 'Measures which brands AI assistants recommend.'],
+    slug: 'yz-gorunurluk', grup: 'arac', ad: ['Yapay zekâ kimi öneriyor?', 'Who does AI recommend?'], renk: '#e0e5ed', yazi: 'kara', durum: calisiyor,
+    kisa: ['Yapay zekânın hangi markaları önerdiğini ölçer.', 'Measures which brands an AI assistant recommends.'],
     ne: [
-      'Yapay zekâ asistanlarına her hafta kahveyle ilgili aynı 50 soruyu soruyor ve yanıtlarda hangi markaların, hangi sitelerin geçtiğini sayıyor. Böylece yapılan bir değişikliğin işe yarayıp yaramadığı sayıyla görülüyor.',
-      'Asks AI assistants the same 50 coffee questions every week and counts which brands and sites their answers mention, so you can see in numbers whether a change made a difference.',
+      'Claude’a kahveyle ilgili aynı 50 soruyu düzenli aralıklarla soruyor ve yanıtlarda hangi markaların, hangi sitelerin geçtiğini sayıyor. Böylece yapılan bir değişikliğin işe yarayıp yaramadığı sayıyla görülüyor.',
+      'Asks Claude the same 50 coffee questions at regular intervals and counts which brands and sites the answers mention, so you can see in numbers whether a change made a difference.',
     ],
     maddeler: [
-      ['Haftadan haftaya karşılaştırma', 'Week by week comparison'],
+      ['Ölçümden ölçüme karşılaştırma', 'Comparison from one run to the next'],
       ['Kaynak gösterilen sitelerin listesi', 'A list of the sites cited as sources'],
-      ['150 yanıtlık bir ölçüm yaklaşık 2 dolar', 'One run of 150 answers costs about $2'],
+      ['Her soru üç kez sorulur, 150 yanıt yaklaşık 2 dolar tutar', 'Each question is asked three times; 150 answers cost about $2'],
     ],
     nasil: [
-      'Küçük, baştan sona okunabilir bir ölçüm hattı. Sonuçlar tek dosyalık bir veritabanında duruyor.',
-      'A small measuring pipeline you can read from end to end, with results in a single-file database.',
+      'Yanıtlar tek dosyalık bir veritabanında saklanıyor. ChatGPT ve Gemini bağlantıları da yazıldı ama henüz ölçüm yapılmadı.',
+      'Answers are kept in a single-file database. Connections to ChatGPT and Gemini are written but have not been measured yet.',
     ],
     not: ['Ekrandaki rakamlar uydurma veriyle üretildi.', 'The numbers on screen come from made-up data.'],
     teknik: 'Python, SQLite, Claude API', platform: ['Bilgisayar', 'Computer'],
     resimler: [['Haftalık eğilim', 'Weekly trend'], ['Marka ve kaynak tabloları', 'Brand and source tables']],
   },
   {
-    slug: 'kota', grup: 'arac', ad: 'Kota', renk: '#d9e0e8', yazi: 'kara', durum: calisiyor,
-    kisa: ['Haftalık kotayı hangi sohbetin yediğini gösterir.', 'Shows which chat is using up the weekly quota.'],
+    slug: 'kota', grup: 'arac', ad: ['Kota', 'Quota'], renk: '#d9e0e8', yazi: 'kara', durum: calisiyor,
+    kisa: ['Claude Code hakkını hangi sohbetin harcadığını gösterir.', 'Shows which chat is using up your Claude Code allowance.'],
     ne: [
       'Claude Code kullananlar için küçük bir Windows penceresi. Masaüstündeki simgeye çift tıklıyorsun, haftalık kotanın ne kadarının dolduğunu ve en çok hangi sohbetin harcadığını görüyorsun.',
       'A small Windows window for Claude Code users. Double-click the desktop icon to see how full the weekly quota is and which chat used the most.',
@@ -434,8 +436,8 @@ export const projeler = [
     resimler: [['Örnek pencere', 'The window with sample data']],
   },
   {
-    slug: 'renk', grup: 'arac', ad: 'Renk Analizi Deneyi', renk: '#efd9e3', yazi: 'kara', durum: ['Deney', 'Experiment'],
-    kisa: ['Beyaz kâğıt, fotoğraftaki rengi düzeltir mi?', 'Can a sheet of paper fix the colours in a photo?'],
+    slug: 'renk', grup: 'arac', ad: ['Renk Analizi Deneyi', 'Colour Analysis Experiment'], renk: '#efd9e3', yazi: 'kara', durum: ['Deney', 'Experiment'],
+    kisa: ['Fotoğrafa konan beyaz kâğıt ışık farkını siler mi, onu ölçer.', 'Tests whether a white sheet of paper can cancel out the lighting in a photo.'],
     ne: [
       '“Sana hangi renk yakışır” uygulamaları aynı kişiye her fotoğrafta başka sonuç veriyor. Bu araç, kareye konan beyaz bir kâğıtla ışığın etkisi silinince sonucun sabitlenip sabitlenmediğini ölçüyor.',
       'Apps that tell you which colours suit you give a different answer for every selfie. This tool measures whether a white sheet of paper in the frame can cancel out the lighting and keep the answer steady.',
@@ -443,9 +445,10 @@ export const projeler = [
     maddeler: [
       ['Ten, saç ve göz rengini ayrı ayrı ölçer', 'Measures skin, hair and eye colour separately'],
       ['Düzeltmeden önceki ve sonraki farkı yan yana koyar', 'Puts the spread before and after correction side by side'],
-      ['Uygulama yapmadan önce soruyu ucuza sınar', 'Tests the question cheaply before building an app'],
+      ['Kareler bilgisayardan çıkmaz', 'Photos never leave the computer'],
     ],
-    nasil: ['Şimdilik yapay örneklerle doğrulandı, gerçek fotoğraflarla ölçüm yapılmadı.', 'Verified on synthetic samples so far, not yet measured on real photos.'],
+    nasil: ['Araç yapay örneklerle doğrulandı. Gerçek fotoğraflarla ölçüm henüz yapılmadı.', 'The tool has been verified on synthetic samples. It has not been run on real photos yet.'],
+    not: ['Ekrandaki 72 kare yapay örnektir, gerçek fotoğraf sonucu değildir.', 'The 72 frames shown are synthetic samples, not results from real photos.'],
     teknik: 'JavaScript, MediaPipe', platform: ['Tarayıcı', 'Browser'],
     resimler: [['Sonuç sayfası', 'Results page']],
   },
@@ -453,9 +456,9 @@ export const projeler = [
 
 // Ayrı sayfası olmayan küçük işler: [ad, açıklama, bağlantı ya da null]
 export const digerleri = [
-  ['Araç teklif karşılaştırma', ['Arabanı satarken alıcı platformların tekliflerini yan yana koyan deneme sitesi.', 'A demo site that puts offers from car-buying platforms side by side.'], 'https://arac-teklif-demo.expo.app'],
-  ['Reklam videoları', ['Kendi uygulamalarım için kodla üretilen dikey reklam filmleri.', 'Vertical ad films for my own apps, generated with code.'], null],
-  ['Fikir tarama', ['Forumlarda ve mağaza yorumlarında tekrar eden ihtiyaçları bulan araç.', 'A tool that finds recurring needs in forums and store reviews.'], null],
+  [['Araç teklif karşılaştırma', 'Car offer comparison'], ['Arabanı satarken alıcı platformların tekliflerini yan yana koyan deneme sitesi.', 'A demo site that puts offers from car-buying platforms side by side.'], 'https://arac-teklif-demo.expo.app'],
+  [['Reklam videoları', 'Ad videos'], ['Kendi uygulamalarım için kodla üretilen dikey reklam filmleri.', 'Vertical ad films for my own apps, generated with code.'], null],
+  [['Fikir tarama', 'Idea finder'], ['Forumlarda ve mağaza yorumlarında tekrar eden ihtiyaçları bulan araç.', 'A tool that finds recurring needs in forums and store reviews.'], null],
 ];
 
 // İlk öğrenme projeleri (2020-2024): [depo, açıklama]
