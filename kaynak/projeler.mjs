@@ -436,7 +436,7 @@ export const projeler = [
     resimler: [['Örnek pencere', 'The window with sample data']],
   },
   {
-    slug: 'renk', grup: 'arac', ad: ['Renk Analizi Deneyi', 'Colour Analysis Experiment'], renk: '#efd9e3', yazi: 'kara', durum: ['Deney', 'Experiment'],
+    slug: 'renk', grup: 'arac', ad: ['Renk Analizi Deneyi', 'Colour Analysis Experiment'], renk: '#efd9e3', yazi: 'kara', durum: ['Deney', 'Experiment'], kod: 'renk-analizi-deney',
     kisa: ['Fotoğrafa konan beyaz kâğıt ışık farkını siler mi, onu ölçer.', 'Tests whether a white sheet of paper can cancel out the lighting in a photo.'],
     ne: [
       '“Sana hangi renk yakışır” uygulamaları aynı kişiye her fotoğrafta başka sonuç veriyor. Bu araç, kareye konan beyaz bir kâğıtla ışığın etkisi silinince sonucun sabitlenip sabitlenmediğini ölçüyor.',
