@@ -202,7 +202,7 @@ export const projeler = [
     resimler: [['Yatırımcılar', 'Investors'], ['Bir portföy', 'A portfolio'], ['Ortak hisseler', 'Consensus'], ['Çeyrek raporu', 'Quarterly report']],
   },
   {
-    slug: 'damla', grup: 'mobil', ad: 'Damla', renk: '#cfe3ff', yazi: 'kara', durum: ['Geliştiriliyor', 'In development'], kod: 'A-Drop-A-day',
+    slug: 'damla', grup: 'mobil', ad: 'Damla', renk: '#cfe3ff', yazi: 'kara', durum: ['Geliştiriliyor', 'In development'],
     kisa: ['Her gün kısa bir bilgi, fıkra ya da güzel söz gönderir.', 'Sends you a short fact, joke or quote every day.'],
     ne: [
       'Seçtiğin konuda, seçtiğin saatte kısa bir bildirim gönderiyor. Yazının tamamı bildirimin içinde okunuyor, uygulamayı açman gerekmiyor. Her bilginin altında kaynağı var.',
