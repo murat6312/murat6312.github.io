@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr" data-dil="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POS Destek Ajanı · Murat Tekin</title>
+<meta name="description" content="Esnafın POS sorununu çözen yapay zekâ destek ajanı.">
+<meta property="og:title" content="POS Destek Ajanı · Murat Tekin">
+<meta property="og:description" content="Esnafın POS sorununu çözen yapay zekâ destek ajanı.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://murat6312.github.io/pos-destek-ajani/">
+<meta property="og:image" content="https://murat6312.github.io/medya/pos-destek-ajani-kapak.jpg">
+<link rel="icon" href="../medya/simge.svg" type="image/svg+xml">
+<link rel="preload" href="../medya/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../stil.css">
+<script>try{var d=localStorage.dil||((navigator.language||'tr').slice(0,2)==='tr'?'tr':'en');document.documentElement.lang=document.documentElement.dataset.dil=d}catch(e){}</script>
+</head>
+<body>
+<header class="ust">
+  <a class="ad" href="../">Murat Tekin</a>
+  <nav>
+    <a href="https://github.com/murat6312">GitHub</a>
+    <a href="https://www.linkedin.com/in/murat-bar%C4%B1%C5%9F-tekin-5329a7147/">LinkedIn</a>
+    <button type="button" id="dil"><span lang="tr">English</span><span lang="en">Türkçe</span></button>
+  </nav>
+</header>
+<main class="ayrinti">
+<section class="kahraman ak genis" style="--renk:#10233b">
+  <div class="soz">
+    <h1>POS Destek Ajanı</h1>
+    <p class="kisa"><span lang="tr">Esnafın POS sorununu çözen yapay zekâ destek ajanı.</span><span lang="en">An AI support agent that sorts out shops’ card terminal problems.</span></p>
+    <ul><li><span lang="tr">Kart numarası yazılırsa yapay zekâya gitmeden gizlenir</span><span lang="en">A card number is masked before it reaches the model</span></li><li><span lang="tr">Ana sınavda 168 denemenin 167’sini geçti</span><span lang="en">Passed 167 of 168 runs in the main test set</span></li><li><span lang="tr">Konuşma başına maliyet yaklaşık 0,001 dolar</span><span lang="en">About $0.001 per conversation</span></li></ul>
+    <div class="dugmeler"><a class="dugme" href="https://github.com/murat6312/pos-destek-ajani"><span lang="tr">Kodu gör</span><span lang="en">See the code</span></a></div>
+  </div>
+  <div class="pencere"><video src="../medya/pos-destek-ajani.mp4" poster="../medya/pos-destek-ajani-kapak.jpg" width="1120" height="630" muted loop playsinline preload="none" aria-label="POS Destek Ajanı"></video></div>
+</section>
+<section class="metin">
+  <div>
+    <h2><span lang="tr">Ne işe yarıyor?</span><span lang="en">What does it do?</span></h2>
+    <p><span lang="tr">Esnaf “dünkü param neden eksik yattı?” diye yazıyor. Ajan ödeme şirketinin sistemine bakıyor, kesintileri kalem kalem açıklıyor, çözemediğini insana devrediyor. İade gibi para hareketlerinde yalnız talep açıyor, kararı bir insan veriyor.</span><span lang="en">A shop owner writes “why was yesterday’s payout short?”. The agent looks into the payment company’s systems, explains each deduction and hands over what it cannot solve. For money movements such as refunds it only files a request, and a person decides.</span></p>
+  </div>
+  <div>
+    <h2><span lang="tr">Nasıl yapıldı?</span><span lang="en">How was it made?</span></h2>
+    <p><span lang="tr">Her değişiklikten önce yeni sınav soruları yazıldı, sonuç öncesi ve sonrasıyla ölçüldü. 488 Python testi, bir Android uygulaması ve yetkilinin onay ekranı var.</span><span lang="en">New test cases were written before every change and results measured before and after. It comes with 488 Python tests, an Android app and an approval screen for staff.</span></p>
+  </div>
+</section>
+<section class="ekranlar">
+  <h2><span lang="tr">Ekranlar</span><span lang="en">Screens</span></h2>
+  <div class="serit" tabindex="0" role="group" aria-label="POS Destek Ajanı">
+    <figure class="dik"><img src="../medya/pos-destek-ajani-1.webp" width="540" height="1200" alt="Hesap sorusu" loading="lazy"><figcaption><span lang="tr">Hesap sorusu</span><span lang="en">A payout question</span></figcaption></figure>
+    <figure class="dik"><img src="../medya/pos-destek-ajani-2.webp" width="540" height="1200" alt="İade onay bekliyor" loading="lazy"><figcaption><span lang="tr">İade onay bekliyor</span><span lang="en">Refund waiting for approval</span></figcaption></figure>
+    <figure class="dik"><img src="../medya/pos-destek-ajani-3.webp" width="540" height="1200" alt="Yetkili onayladı" loading="lazy"><figcaption><span lang="tr">Yetkili onayladı</span><span lang="en">Approved by staff</span></figcaption></figure>
+    <figure class="dik"><img src="../medya/pos-destek-ajani-4.webp" width="540" height="1200" alt="Kart numarası uyarısı" loading="lazy"><figcaption><span lang="tr">Kart numarası uyarısı</span><span lang="en">Card number warning</span></figcaption></figure>
+  </div>
+  <p class="not"><span lang="tr">Bütün veriler sentetiktir.</span><span lang="en">All data is synthetic.</span></p>
+</section>
+<dl class="kunye">
+  <div><dt><span lang="tr">Durum</span><span lang="en">Status</span></dt><dd><span lang="tr">Çalışıyor</span><span lang="en">Working</span></dd></div>
+  <div><dt><span lang="tr">Nerede çalışır</span><span lang="en">Runs on</span></dt><dd><span lang="tr">Sunucu, Android</span><span lang="en">Server, Android</span></dd></div>
+  <div><dt><span lang="tr">Teknoloji</span><span lang="en">Built with</span></dt><dd>Python, FastAPI, Claude API, Kotlin</dd></div>
+  <div><dt><span lang="tr">Kod</span><span lang="en">Code</span></dt><dd><a href="https://github.com/murat6312/pos-destek-ajani"><span lang="tr">GitHub’da</span><span lang="en">On GitHub</span></a></dd></div>
+</dl>
+<nav class="gecis"><a href="../"><span lang="tr">Bütün projeler</span><span lang="en">All projects</span></a><a href="../otel-misafir-ajani/"><span lang="tr">Sıradaki:</span><span lang="en">Next:</span> Otel Misafir Ajanı</a></nav>
+</main>
+<script src="../betik.js"></script>
+</body>
+</html>
