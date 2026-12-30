@@ -419,7 +419,7 @@ export const projeler = [
     resimler: [['Haftalık eğilim', 'Weekly trend'], ['Marka ve kaynak tabloları', 'Brand and source tables']],
   },
   {
-    slug: 'kota', grup: 'arac', ad: ['Kota', 'Quota'], renk: '#d9e0e8', yazi: 'kara', durum: calisiyor,
+    slug: 'kota', grup: 'arac', ad: ['Kota', 'Quota'], renk: '#d9e0e8', yazi: 'kara', durum: calisiyor, kod: 'kota-gostergesi',
     kisa: ['Claude Code hakkını hangi sohbetin harcadığını gösterir.', 'Shows which chat is using up your Claude Code allowance.'],
     ne: [
       'Claude Code kullananlar için küçük bir Windows penceresi. Masaüstündeki simgeye çift tıklıyorsun, haftalık kotanın ne kadarının dolduğunu ve en çok hangi sohbetin harcadığını görüyorsun.',
