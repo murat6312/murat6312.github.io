@@ -201,7 +201,7 @@ export const projeler = [
     resimler: [['Paylaşma kartı', 'Share card'], ['Bildirim', 'The notification'], ['Bilgi ve kaynağı', 'A fact and its source']],
   },
   {
-    slug: 'golden-frame', grup: 'mobil', ad: 'Golden Frame', renk: '#3b2fa8', yazi: 'ak', durum: durdu,
+    slug: 'golden-frame', grup: 'mobil', ad: 'Golden Frame', renk: '#3b2fa8', yazi: 'ak', durum: durdu, kod: 'mybestpic',
     kisa: ['Videolarının içindeki en iyi fotoğrafları bulur.', 'Finds the best photos hiding in your videos.'],
     ne: [
       'Fotoğraf çekmek yerine video çekmişsin. Golden Frame galerindeki videoları telefonda tarar, en iyi çıktığın anları bulur ve kart destesi gibi önüne dizer. Beğendiğini sağa kaydırınca tam çözünürlüklü fotoğraf olarak kaydeder.',
@@ -213,8 +213,8 @@ export const projeler = [
       ['Videolar telefondan çıkmaz', 'Videos never leave the phone'],
     ],
     nasil: [
-      'Önce videonun tamamına seyrek bakılıyor, sonra yalnız umut veren anların çevresi kare kare inceleniyor. Böylece uzun videolarda daha az pil ve zaman harcanıyor. Benzerleri tutmadığı için yayınlamadım.',
-      'The whole video is sampled lightly first, then only the promising moments are examined frame by frame, which saves time and battery on long videos. Similar apps never took off, so I did not release it.',
+      'Önce videonun tamamına seyrek bakılıyor, sonra yalnız umut veren anların çevresi kare kare inceleniyor. Böylece uzun videolarda daha az pil ve zaman harcanıyor. Benzerleri tutmadığı için yayınlamadım. Nedenleri GitHub’da yazıyor.',
+      'The whole video is sampled lightly first, then only the promising moments are examined frame by frame, which saves time and battery on long videos. Similar apps never took off, so I did not release it. My reasons are on GitHub.',
     ],
     not: ['Örnek videolar: Mixkit.', 'Sample footage: Mixkit.'],
     teknik: 'React Native, Expo, Kotlin, Swift, ML Kit', platform: ['Android, iOS', 'Android, iOS'], kapak: 3,
