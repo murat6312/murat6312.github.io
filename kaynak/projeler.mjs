@@ -124,26 +124,6 @@ export const projeler = [
     resimler: [['Kitaplık', 'Library'], ['Bir sayfa', 'A page'], ['Dışa aktarma', 'Export']],
   },
   {
-    slug: 'golden-frame', grup: 'mobil', ad: 'Golden Frame', renk: '#3b2fa8', yazi: 'ak', durum: hazirlik,
-    kisa: ['Videolarının içindeki en iyi fotoğrafları bulur.', 'Finds the best photos hiding in your videos.'],
-    ne: [
-      'Fotoğraf çekmek yerine video çekmişsin. Golden Frame galerindeki videoları telefonda tarar, en iyi çıktığın anları bulur ve kart destesi gibi önüne dizer. Beğendiğini sağa kaydırınca tam çözünürlüklü fotoğraf olarak kaydeder.',
-      'You recorded a video instead of taking photos. Golden Frame scans your gallery videos on the phone, finds the moments you look your best and deals them out like cards. Swipe right and the frame is saved as a full-resolution photo.',
-    ],
-    maddeler: [
-      ['Gözler açık mı, gülüyor mu, kare net mi diye bakar', 'Looks for open eyes, a smile and a sharp frame'],
-      ['Yeni video çektiğin gün haber verir', 'Lets you know on days you recorded something'],
-      ['Videolar telefondan çıkmaz', 'Videos never leave the phone'],
-    ],
-    nasil: [
-      'Önce videonun tamamına seyrek bakılıyor, sonra yalnız umut veren anların çevresi kare kare inceleniyor. Böylece uzun videolarda daha az pil ve zaman harcanıyor.',
-      'The whole video is sampled lightly first, then only the promising moments are examined frame by frame, which saves time and battery on long videos.',
-    ],
-    not: ['Örnek videolar: Mixkit.', 'Sample footage: Mixkit.'],
-    teknik: 'React Native, Expo, Kotlin, Swift, ML Kit', platform: ['Android, iOS', 'Android, iOS'], kapak: 3,
-    resimler: [['İlk açılış', 'First launch'], ['Kareler hazır olunca gelen bildirim', 'Notification when frames are ready'], ['Kaydırarak seç', 'Swipe to keep'], ['Kaydedilenler', 'Saved']],
-  },
-  {
     slug: 'yz-haberi', grup: 'mobil', ad: ['Günün Yapay Zeka Haberi', 'AI Story of the Day'], renk: '#c9cef2', yazi: 'kara', durum: hazirlik,
     kisa: ['Yapay zekâda günün en önemli haberini Türkçe özetler.', 'Sums up the most important AI story of the day, in Turkish.'],
     ne: [
@@ -219,6 +199,26 @@ export const projeler = [
     ],
     teknik: 'React Native, Expo, TypeScript', platform: ['Android, iOS', 'Android, iOS'],
     resimler: [['Paylaşma kartı', 'Share card'], ['Bildirim', 'The notification'], ['Bilgi ve kaynağı', 'A fact and its source']],
+  },
+  {
+    slug: 'golden-frame', grup: 'mobil', ad: 'Golden Frame', renk: '#3b2fa8', yazi: 'ak', durum: durdu,
+    kisa: ['Videolarının içindeki en iyi fotoğrafları bulur.', 'Finds the best photos hiding in your videos.'],
+    ne: [
+      'Fotoğraf çekmek yerine video çekmişsin. Golden Frame galerindeki videoları telefonda tarar, en iyi çıktığın anları bulur ve kart destesi gibi önüne dizer. Beğendiğini sağa kaydırınca tam çözünürlüklü fotoğraf olarak kaydeder.',
+      'You recorded a video instead of taking photos. Golden Frame scans your gallery videos on the phone, finds the moments you look your best and deals them out like cards. Swipe right and the frame is saved as a full-resolution photo.',
+    ],
+    maddeler: [
+      ['Gözler açık mı, gülüyor mu, kare net mi diye bakar', 'Looks for open eyes, a smile and a sharp frame'],
+      ['Yeni video çektiğin gün haber verir', 'Lets you know on days you recorded something'],
+      ['Videolar telefondan çıkmaz', 'Videos never leave the phone'],
+    ],
+    nasil: [
+      'Önce videonun tamamına seyrek bakılıyor, sonra yalnız umut veren anların çevresi kare kare inceleniyor. Böylece uzun videolarda daha az pil ve zaman harcanıyor. Benzerleri tutmadığı için yayınlamadım.',
+      'The whole video is sampled lightly first, then only the promising moments are examined frame by frame, which saves time and battery on long videos. Similar apps never took off, so I did not release it.',
+    ],
+    not: ['Örnek videolar: Mixkit.', 'Sample footage: Mixkit.'],
+    teknik: 'React Native, Expo, Kotlin, Swift, ML Kit', platform: ['Android, iOS', 'Android, iOS'], kapak: 3,
+    resimler: [['İlk açılış', 'First launch'], ['Kareler hazır olunca gelen bildirim', 'Notification when frames are ready'], ['Kaydırarak seç', 'Swipe to keep'], ['Kaydedilenler', 'Saved']],
   },
   {
     slug: 'wakecoach', grup: 'mobil', ad: 'WakeCoach', renk: '#2e1f5e', yazi: 'ak', video: 'dik', durum: durdu, kod: 'WakeCoach',
