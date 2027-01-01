@@ -29,8 +29,8 @@ export const projeler = [
       'A calm puzzle game. You pull a pinwheel with your finger and let go, and its wind pushes the stacked blocks off the island. Spins are limited, so the puzzle is which one to turn, which way and how many times.',
     ],
     maddeler: [
-      ['10 dünya, 300 bölüm ve her gün yeni bir bölüm', '10 worlds, 300 levels and a new level every day'],
-      ['Yavaş yavaş açılan 33 yeni öğe: buz, fener, trambolin, roket', '33 new elements that arrive one by one: ice, lanterns, trampolines, rockets'],
+      ['17 dünya, 510 bölüm ve her gün yeni bir bölüm', '17 worlds, 510 levels and a new level every day'],
+      ['Yavaş yavaş açılan 50 yeni öğe: buz, fener, trambolin, roket', '50 new elements that arrive one by one: ice, lanterns, trampolines, rockets'],
       ['Her yeni öğeyi oyunun içinden kısa bir canlandırma tanıtır', 'Each new element is introduced by a short clip from the game itself'],
     ],
     nasil: [
@@ -38,7 +38,7 @@ export const projeler = [
       'The physics gives exactly the same result on a phone and on a computer, so a solver can check ahead of time that every level can be won.',
     ],
     teknik: 'React Native, Expo, TypeScript, Skia', platform: ['Android, iOS', 'Android, iOS'],
-    resimler: [['Ana ekran', 'Home'], ['Gök Adaları', 'Sky Islands'], ['92. bölüm', 'Level 92'], ['277. bölüm', 'Level 277'], ['Şans çarkı', 'Lucky wheel'], ['On dünya', 'The ten worlds']],
+    resimler: [['Ana ekran', 'Home'], ['Gök Adaları', 'Sky Islands'], ['92. bölüm', 'Level 92'], ['277. bölüm', 'Level 277'], ['Şans çarkı', 'Lucky wheel'], ['İlk on dünya', 'The first ten worlds']],
   },
   {
     slug: 'elastic-connect', grup: 'oyun', ad: 'Elastic Connect', renk: '#0e4f5c', yazi: 'ak', video: 'dik', durum: hazirlik,
